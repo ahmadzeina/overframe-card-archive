@@ -12,7 +12,7 @@ An interactive 3D card rack and digital archive showcasing Yu-Gi-Oh! Overframe c
 
 | 3D Card Rack | Detail & Original Card Reveal | About Me Sheet |
 | :---: | :---: | :---: |
-| ![3D Card Rack](./screenshots/rack.png) | ![Detail Sheet](./screenshots/detail.png) | ![About Me Sheet](./screenshots/about.png) |
+| ![3D Card Rack](rack.png) | ![Detail Sheet](detail.png) | ![About Me Sheet](about.png) |
 
 ## Features
 
