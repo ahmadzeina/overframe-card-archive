@@ -1,6 +1,18 @@
 # AHMAD ZEINA — Overframe Card Archive
 
 An interactive 3D card rack and digital archive showcasing Yu-Gi-Oh! Overframe cards, their original counterparts, and full-bleed artwork wallpapers.
+## Preview
+
+> **Live Demo:** [View on Vercel](https://overframe-card-archive.vercel.app/)
+
+
+<video src="demo-clip.mp4" controls muted loop playsinline width="100%"></video>
+
+### Screenshots
+
+| 3D Card Rack | Detail & Original Card Reveal | About Me Sheet |
+| :---: | :---: | :---: |
+| ![3D Card Rack](./screenshots/rack.png) | ![Detail Sheet](./screenshots/detail.png) | ![About Me Sheet](./screenshots/about.png) |
 
 ## Features
 
